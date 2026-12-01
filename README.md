@@ -98,7 +98,7 @@ Mostly Python, Terraform and streaming data. Currently at
 | Project | What it is | Stack | Last pushed |
 | --- | --- | --- | --- |
 | [thesammy2010.com](https://github.com/thesammy2010/thesammy2010.com) | Repo for thesammy2010.com | TypeScript | today |
-| [terraform](https://github.com/thesammy2010/terraform) | Terraform Code | HCL | 8 days ago |
+| [terraform](https://github.com/thesammy2010/terraform) | Terraform Code | HCL | 10 days ago |
 | [coded-animations](https://github.com/thesammy2010/coded-animations) | Tested using coded animations | Python | 3 months ago |
 <!-- PROJECTS:END -->
 
@@ -109,7 +109,7 @@ Mostly Python, Terraform and streaming data. Currently at
      stats-card services do. -->
 <!-- LANGUAGES:START -->
 ```text
-TypeScript  ████████████████████████░░░░   84.4%
+TypeScript  ████████████████████████░░░░   84.5%
 CSS         ████░░░░░░░░░░░░░░░░░░░░░░░░   13.1%
 Python      ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    1.4%
 HCL         ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.9%
