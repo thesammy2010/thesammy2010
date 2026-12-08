@@ -98,8 +98,8 @@ Mostly Python, Terraform and streaming data. Currently at
 | Project | What it is | Stack | Last pushed |
 | --- | --- | --- | --- |
 | [thesammy2010.com](https://github.com/thesammy2010/thesammy2010.com) | Repo for thesammy2010.com | TypeScript | today |
-| [osm-section-planner](https://github.com/thesammy2010/osm-section-planner) | Plan Beavers/Cubs/Scouts numbers per term and waitlist invites from OSM data | TypeScript | today |
-| [terraform](https://github.com/thesammy2010/terraform) | Terraform Code | HCL | yesterday |
+| [osm-section-planner](https://github.com/thesammy2010/osm-section-planner) | Plan Beavers/Cubs/Scouts numbers per term and waitlist invites from OSM data | TypeScript | yesterday |
+| [terraform](https://github.com/thesammy2010/terraform) | Terraform Code | HCL | 2 days ago |
 | [coded-animations](https://github.com/thesammy2010/coded-animations) | Tested using coded animations | Python | 3 months ago |
 <!-- PROJECTS:END -->
 
