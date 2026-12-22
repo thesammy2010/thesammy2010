@@ -98,8 +98,8 @@ Mostly Python, Terraform and streaming data. Currently at
 | Project | What it is | Stack | Last pushed |
 | --- | --- | --- | --- |
 | [thesammy2010.com](https://github.com/thesammy2010/thesammy2010.com) | Repo for thesammy2010.com | TypeScript | today |
-| [terraform](https://github.com/thesammy2010/terraform) | Terraform Code | HCL | today |
-| [osm-section-planner](https://github.com/thesammy2010/osm-section-planner) | Plan Beavers/Cubs/Scouts numbers per term and waitlist invites from OSM data | TypeScript | 14 days ago |
+| [terraform](https://github.com/thesammy2010/terraform) | Terraform Code | HCL | yesterday |
+| [osm-section-planner](https://github.com/thesammy2010/osm-section-planner) | Plan Beavers/Cubs/Scouts numbers per term and waitlist invites from OSM data | TypeScript | 15 days ago |
 | [coded-animations](https://github.com/thesammy2010/coded-animations) | Tested using coded animations | Python | 3 months ago |
 <!-- PROJECTS:END -->
 
@@ -110,9 +110,9 @@ Mostly Python, Terraform and streaming data. Currently at
      stats-card services do. -->
 <!-- LANGUAGES:START -->
 ```text
-TypeScript  ████████████████████████░░░░   83.9%
-CSS         ████░░░░░░░░░░░░░░░░░░░░░░░░   12.7%
-Python      ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    1.7%
+TypeScript  ████████████████████████░░░░   84.0%
+CSS         ████░░░░░░░░░░░░░░░░░░░░░░░░   12.6%
+Python      ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    1.6%
 HCL         ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    1.4%
 HTML        ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.4%
 ```
